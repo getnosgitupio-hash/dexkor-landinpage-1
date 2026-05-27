@@ -104,7 +104,7 @@ export default function BookCover() {
           {/* Title */}
           <div className="relative z-[3] flex-1 flex flex-col justify-center my-2">
             <div
-              className="cover-kicker font-mono font-semibold mb-5 flex items-center gap-2.5"
+              className="cover-kicker font-mono font-semibold mb-5 flex items-center gap-2.5 text-white"
               style={{
                 fontSize: 9,
                 letterSpacing: '.22em',

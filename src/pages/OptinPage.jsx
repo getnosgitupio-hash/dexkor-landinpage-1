@@ -116,7 +116,7 @@ export default function OptinPage() {
                 padding: '7px 14px',
               }}
             >
-              <span className="w-2 h-2 rounded-full bg-accent animate-blink" />
+              <span className="w-2 h-2 rounded-full bg-accent animate-blink text-white" />
               Free Field Guide · 15 Pages
             </div>
 

@@ -11,8 +11,8 @@ export default function UrgencyStrip() {
         letterSpacing: '.04em',
       }}
     >
-      <span className="inline-block animate-bolt mr-1.5">⚡</span>
-      <b className="text-accent-light font-bold">FREE FIELD GUIDE</b>
+      <span className="inline-block animate-bolt mr-1.5 text-white">⚡</span>
+      <b className="text-accent-light font-bold text-white">FREE FIELD GUIDE</b>
       &nbsp;·&nbsp; 15 pages · 22-minute read · Instant PDF download
     </div>
   );
