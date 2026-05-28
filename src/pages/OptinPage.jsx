@@ -392,7 +392,7 @@ export default function OptinPage() {
 
           <a
             href="#optinFormCard"
-            className="final-cta-shine inline-flex items-center gap-3 relative overflow-hidden text-paper font-sans font-bold uppercase border-0 rounded-[10px] no-underline isolate transition-transform duration-150 cursor-pointer hover:-translate-y-0.5"
+            className="final-cta-shine inline-flex items-center gap-6 relative overflow-hidden text-paper font-sans font-bold uppercase border-0 rounded-[10px] no-underline isolate transition-transform duration-150 cursor-pointer hover:-translate-y-0.5"
             style={{
               padding: '18px 36px',
               fontSize: 13,
@@ -408,7 +408,7 @@ export default function OptinPage() {
           </a>
 
           <div
-            className="mt-6 inline-flex items-center gap-2.5 text-[12.5px] font-medium"
+        className="mt-12 ml-8 inline-flex items-center gap-2.5 text-[12.5px] font-medium"
             style={{ color: 'rgba(255,255,255,.7)' }}
           >
             <span
